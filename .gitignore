@@ -1,0 +1,36 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+*.env
+
+# Python virtual environments
+venv/
+env/
+.venv/
+
+# Pipenv / Poetry
+Pipfile.lock
+poetry.lock
+
+# VSCode settings
+.vscode/
+
+# Logs
+*.log
+*.sqlite3
+
+# Alembic / migrations (optional: keep versions)
+# alembic/versions/*
+
+# MyPy / Pylint / coverage
+.mypy_cache/
+pylint-report.txt
+.coverage
+htmlcov/
+
+# Pytest
+.pytest_cache/
